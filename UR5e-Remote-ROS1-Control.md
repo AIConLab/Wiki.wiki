@@ -64,7 +64,6 @@ where `-n1` will allow command to print just 1 message.
 
 If nothing appears for the joint state topic, then something is wrong and you will need to debug.
 
-[arm_remote_control.qt](https://utsacloud-my.sharepoint.com/:v:/g/personal/jiannan_cai_utsa_edu/EbkRj8TfMrlMuok9V0vvyToBGlMVX56FMNvvTDCCeV0jzQ?e=3oG0uP) 
 
 ### Control Of The Arm
 
