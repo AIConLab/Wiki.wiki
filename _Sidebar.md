@@ -1,4 +1,2 @@
-## Club Information:
-### General:
-  * [Home](Home) 🏠
-  * [News](News) 📰
+##[Home](Home) 🏠
+##[News](News) 📰
