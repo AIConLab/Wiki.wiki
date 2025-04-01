@@ -1,2 +1,2 @@
-##[Home](Home) 🏠
-##[News](News) 📰
+## [Home](Home) 🏠
+## [News](News) 📰
